@@ -99,4 +99,6 @@ SEO 重点页面：
 - `/categories.html`：完整产品目录
 - `/product-detail.html`：口腔扫描仪产品详情页
 
+GEO（生成式搜索优化）内容原则：重点产品页使用明确的产品实体、直接回答式摘要、规格表、采购 FAQ、适用买家和可验证声明，方便搜索引擎和 AI 搜索系统提取完整答案。新增产品页应优先覆盖有采购意图的词组，例如 `supplier`、`wholesale`、`MOQ`、`OEM` 和 `price`，避免仅复制图片文件名或批量生成重复页面。
+
 每次新增或修改 SEO 页面后，同步更新 `sitemap.xml`，然后提交 GitHub。发布后在 Google Search Console 中提交 sitemap，或使用 URL 检查工具请求重新抓取。
