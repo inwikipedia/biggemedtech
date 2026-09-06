@@ -153,6 +153,68 @@ body {
 	overflow: hidden;
 }
 
+.seo-hero-copy {
+	position: absolute;
+	z-index: 3;
+	left: 50%;
+	top: 50%;
+	transform: translate(-50%, -50%);
+	width: min(900px, calc(100% - 2rem));
+	padding: 1.5rem 2rem;
+	background: rgba(0, 37, 77, 0.62);
+	border-radius: 8px;
+	text-align: center;
+	color: #fff;
+	text-shadow: 0 1px 2px rgba(0, 0, 0, 0.35);
+}
+
+.seo-hero-copy h1 {
+	font-size: clamp(1.8rem, 4vw, 3.25rem);
+	line-height: 1.15;
+	margin-bottom: 0.75rem;
+}
+
+.seo-hero-copy p {
+	font-size: clamp(1rem, 2vw, 1.25rem);
+	margin: 0;
+}
+
+.seo-intro,
+.faq-section {
+	padding: 3.5rem 0;
+}
+
+.seo-intro h2,
+.faq-section h2 {
+	margin-bottom: 1rem;
+}
+
+.seo-intro p {
+	max-width: 900px;
+	margin: 0.75rem auto;
+	font-size: 1.05rem;
+}
+
+.seo-intro a,
+.faq-section a {
+	color: #0066cc;
+	font-weight: 600;
+}
+
+.faq-list {
+	max-width: 900px;
+	margin: 0 auto;
+}
+
+.faq-list h3 {
+	margin-top: 1.25rem;
+	font-size: 1.1rem;
+}
+
+.faq-list p {
+	margin-top: 0.35rem;
+}
+
 .hero-slider {
 	width: 100%;
 	margin: 0;

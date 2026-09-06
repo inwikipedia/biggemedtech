@@ -85,3 +85,18 @@ Bigger Medical Technology是一家专业的医疗设备供应商，提供小MOQ�
 
 - 2026年1月：完成所有10种语言的翻译
 - 包括德语、西班牙语、法语、意大利语、日语、马来语、荷兰语、葡萄牙语、罗马尼亚语和俄语
+
+## 静态站发布与 SEO 页面
+
+本站保持 GitHub 静态资源架构：修改并推送 `main` 分支后，由 GitHub Pages 提供文件，Cloudflare 继续负责自定义域名、DNS 与 HTTPS 代理，不需要后端服务或数据库。
+
+SEO 重点页面：
+
+- `/`：英文首页，包含医疗设备供应商、Small MOQ、OEM/ODM 和全球配送主题
+- `/dental-equipment.html`：牙科设备供应商落地页
+- `/rehabilitation-equipment.html`：康复设备供应商落地页
+- `/medical-consumables.html`：医疗耗材供应商落地页
+- `/categories.html`：完整产品目录
+- `/product-detail.html`：口腔扫描仪产品详情页
+
+每次新增或修改 SEO 页面后，同步更新 `sitemap.xml`，然后提交 GitHub。发布后在 Google Search Console 中提交 sitemap，或使用 URL 检查工具请求重新抓取。
