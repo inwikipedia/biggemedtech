@@ -727,6 +727,63 @@ body {
 	opacity: 0.9;
 }
 
+/* ShipSaver */
+.shipsaver-panel {
+	padding: 2rem;
+	background: #f3f8fd;
+}
+
+.shipsaver-panel .container {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 1.5rem;
+}
+
+.shipsaver-panel h2 {
+	color: #123b63;
+	font-size: 1.25rem;
+	line-height: 1.35;
+	margin-bottom: .35rem;
+}
+
+.shipsaver-panel h2 span {
+	color: #0066cc;
+}
+
+.shipsaver-panel p {
+	max-width: 75ch;
+	color: #43566b;
+}
+
+.shipsaver-panel a {
+	flex: none;
+	padding: .75rem 1.25rem;
+	border-radius: .5rem;
+	background: #0066cc;
+	color: white;
+	text-decoration: none;
+	text-align: center;
+	font-weight: 600;
+}
+
+.shipsaver-panel a:hover,
+.shipsaver-panel a:focus-visible {
+	background: #004e9c;
+}
+
+@media (max-width: 768px) {
+	.shipsaver-panel {
+		padding: 1.5rem 1rem;
+	}
+
+	.shipsaver-panel .container {
+		flex-direction: column;
+		align-items: stretch;
+		gap: 1rem;
+	}
+}
+
 /* 页脚 */
 .footer {
 	background: #1a1a1a;
